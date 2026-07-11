@@ -1,0 +1,5 @@
+model,RMSE,MAE,Precision@10,Recall@10,NDCG@10,Coverage,n_predictions,n_users_evaluated
+SVD (From Scratch),1.1926,0.9487,0.0537,0.0572,0.0679,0.5082,8189,95
+Hybrid (SVD + NLP),1.1926,0.9487,0.0358,0.0399,0.0402,0.7623,8189,95
+
+
